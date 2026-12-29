@@ -161,6 +161,8 @@ footer{color:var(--muted);font-size:.9rem;margin-top:28px;text-align:center}
 .port-grid p{margin:0 0 8px;font-size:.88rem;color:var(--muted)}
 
 /* ---------- 圖解 / 心智圖 / 四類對照 ---------- */
+section.block,.card{scroll-margin-top:190px}
+@media(max-width:640px){section.block,.card{scroll-margin-top:230px}}
 .navrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .navrow a{border:1.5px dashed var(--brand2);color:var(--brand2);background:var(--panel);
   border-radius:999px;padding:6px 14px;font-weight:700;text-decoration:none;min-height:40px;
@@ -272,13 +274,6 @@ footer{color:var(--muted);font-size:.9rem;margin-top:28px;text-align:center}
       <button class="chip" data-filter="bonus" aria-pressed="false">加分技能 10 項</button>
       <button class="chip" data-filter="work" aria-pressed="false">工作內容</button>
     </div>
-    <nav class="navrow" aria-label="快速跳轉">
-      <a href="#compare4">🗂 四類考科一樣嗎？</a>
-      <a href="#mindmap">🧠 整體心智圖</a>
-      <a href="#arch">🏗 全架構圖</a>
-      <a href="#road">🛣 學習順序</a>
-      <a href="#grid">📚 20 個模組</a>
-    </nav>
     <div class="progress-line">
       <span id="progressText">完成度：0 / 20（本次瀏覽勾選）</span>
       <div class="progress-bar" aria-hidden="true"><i id="progressFill"></i></div>
@@ -286,6 +281,13 @@ footer{color:var(--muted);font-size:.9rem;margin-top:28px;text-align:center}
     </div>
   </div>
 
+    <nav class="navrow" aria-label="快速跳轉">
+      <a href="#compare4">🗂 四類考科一樣嗎？</a>
+      <a href="#mindmap">🧠 整體心智圖</a>
+      <a href="#arch">🏗 全架構圖</a>
+      <a href="#road">🛣 學習順序</a>
+      <a href="#grid">📚 20 個模組</a>
+    </nav>
   <section class="block" id="gate">
     <h2>先看門檻：必要資格（沒過這關，技能再多也報不了）</h2>
     <p class="lead">這三項是簡章的硬門檻，不是加分項。先逐項對照自己，再往下看技能。</p>
